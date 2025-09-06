@@ -1,0 +1,27 @@
+# Python / Appium
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mobile binaries & builds
+*.apk
+*.aab
+*.ipa
+*.jar
+*.aar
+
+# Reports / screenshots / logs
+allure-results/
+allure-report/
+reports/
+logs/
+screenshots/
+
+# IDE/OS junk
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
